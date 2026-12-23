@@ -9,4 +9,4 @@ HTML for  page  structure
 CSS  for responsive  styling and dark t
 JavaScript (ES6) for interactive score 
 Live Demo
-https://github.io
+https://sukanyasahu123.github.io/3D-Gelaxy/
